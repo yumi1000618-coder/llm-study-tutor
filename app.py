@@ -2,7 +2,7 @@ import os
 from openai import OpenAI
 import streamlit as st
 
-MODEL_NAME = "llama-3.3-70b-versatile"
+MODEL_NAME = "openai/gpt-oss-120b"
 GROQ_BASE_URL = "https://api.groq.com/openai/v1"
 
 st.set_page_config(page_title="AI Study Tutor", page_icon="📚", layout="centered")
